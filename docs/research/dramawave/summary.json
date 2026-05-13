@@ -1,0 +1,54 @@
+[
+  {
+    "label": "official-site",
+    "url": "https://mydramawave.com/",
+    "finalUrl": "https://mydramawave.com/",
+    "status": 200,
+    "title": "DramaWave",
+    "ok": true,
+    "manifest": []
+  },
+  {
+    "label": "tech-site",
+    "url": "https://dramawave.tech/",
+    "finalUrl": "about:blank",
+    "title": "",
+    "ok": false,
+    "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://dramawave.tech/\nCall log:\n\u001b[2m  - navigating to \"https://dramawave.tech/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "label": "google-play",
+    "url": "https://play.google.com/store/apps/details?gl=us&id=com.dramawave.app",
+    "finalUrl": "https://play.google.com/store/apps/details?gl=us&id=com.dramawave.app",
+    "status": 200,
+    "title": "DramaWave - Dramas & Reels - Google Play 上的应用",
+    "ok": true,
+    "manifest": []
+  },
+  {
+    "label": "app-store-id",
+    "url": "https://apps.apple.com/us/app/id6670430706",
+    "finalUrl": "about:blank",
+    "title": "",
+    "ok": false,
+    "error": "page.goto: net::ERR_ABORTED at https://apps.apple.com/us/app/id6670430706\nCall log:\n\u001b[2m  - navigating to \"https://apps.apple.com/us/app/id6670430706\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "label": "privacy-root",
+    "url": "https://mydramawave.com/privacy",
+    "finalUrl": "https://mydramawave.com/privacy",
+    "status": 200,
+    "title": "Not Found",
+    "ok": true,
+    "manifest": []
+  },
+  {
+    "label": "terms-root",
+    "url": "https://mydramawave.com/terms",
+    "finalUrl": "https://mydramawave.com/terms",
+    "status": 200,
+    "title": "Not Found",
+    "ok": true,
+    "manifest": []
+  }
+]

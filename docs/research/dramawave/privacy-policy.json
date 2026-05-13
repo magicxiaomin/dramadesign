@@ -1,0 +1,10 @@
+{
+  "label": "privacy-policy",
+  "url": "https://mydramawave.com/privacy.html",
+  "ok": false,
+  "finalUrl": "https://mydramawave.com/privacy.html",
+  "status": 200,
+  "title": "Not Found",
+  "text": "The page you are looking for does not exist",
+  "error": "locator.evaluateAll: TypeError: nodes.slice(...).map(...).catch is not a function\n    at eval (eval at evaluate (:302:30), <anonymous>:1:115)\n    at UtilityScript.evaluate (<anonymous>:304:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+}

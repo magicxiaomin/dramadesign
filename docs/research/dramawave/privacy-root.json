@@ -1,0 +1,19 @@
+{
+  "label": "privacy-root",
+  "url": "https://mydramawave.com/privacy",
+  "ok": true,
+  "finalUrl": "https://mydramawave.com/privacy",
+  "status": 200,
+  "title": "Not Found",
+  "text": "The page you are looking for does not exist",
+  "links": [],
+  "buttons": [],
+  "inputs": [],
+  "manifest": [],
+  "images": [
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/ic-chevron-left-DsdS52H1.webp"
+    }
+  ]
+}

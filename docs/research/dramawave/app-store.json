@@ -1,0 +1,6 @@
+{
+  "label": "app-store",
+  "url": "https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706",
+  "ok": false,
+  "error": "page.goto: net::ERR_ABORTED at https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706\nCall log:\n\u001b[2m  - navigating to \"https://apps.apple.com/us/app/dramawave-dramas-reels/id6670430706\", waiting until \"domcontentloaded\"\u001b[22m\n"
+}

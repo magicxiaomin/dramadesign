@@ -1,0 +1,50 @@
+{
+  "title": "Your Account Dashboard at ReelShort",
+  "url": "https://www.reelshort.com/dashboard",
+  "text": "Guest\nUID:801461374\nAccount Balance\n0\nCoins\n0\nBonus\nTop Up\nWallet\nMy List & History\nFeedback\nLog in\nABOUT\nSUPPORT\nCOMMUNITY\n© 2026 Crazy Maple Studio™, Inc. All Rights Reserved.",
+  "buttons": [
+    {
+      "tag": "INPUT",
+      "text": "Search anything you like",
+      "cls": "w-full border-0 bg-transparent text-white px-8/vw text-16/vw md:px-8px md:text-16px focus:outline-none group-data-[query=false]:text-20px"
+    }
+  ],
+  "links": [
+    {
+      "text": "Terms of Service",
+      "href": "https://www.reelshort.com/user-agreement.html"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "https://www.reelshort.com/privacy-agreement.html"
+    },
+    {
+      "text": "Contact UsService Hours: Monday to Sunday, 12am to 8am(ET)",
+      "href": "mailto:reelshort.support@crazymaplestudio.com"
+    },
+    {
+      "text": "Media & Public Relations",
+      "href": "mailto:rachelbencosme@crazymaplestudio.com"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/ReelShortTV/"
+    },
+    {
+      "text": "",
+      "href": "https://www.youtube.com/@reelshortapp"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/reelshortapp/"
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@reelshortapp"
+    },
+    {
+      "text": "",
+      "href": "https://reelshort.fandom.com/wiki/Local_Sitemap"
+    }
+  ]
+}

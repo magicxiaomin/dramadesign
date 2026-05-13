@@ -1,0 +1,72 @@
+{
+  "label": "official-site",
+  "url": "https://mydramawave.com/",
+  "ok": true,
+  "finalUrl": "https://mydramawave.com/",
+  "status": 200,
+  "title": "DramaWave",
+  "text": "RECHARGE\n\nTerms of Use\n|\nPrivacy Policy\n\nContact Us：dramawavesupport@mydramawave.com",
+  "links": [
+    {
+      "text": "",
+      "href": "https://skyproduction.ai/"
+    },
+    {
+      "text": "RECHARGE",
+      "href": "https://mydramawave.com/recharge-h5/"
+    },
+    {
+      "text": "Terms of Use",
+      "href": "https://mydramawave.com/rules/terms.html"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "https://mydramawave.com/rules/privacy.html"
+    }
+  ],
+  "buttons": [],
+  "inputs": [],
+  "manifest": [],
+  "images": [
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/common-bg-BvumOwYq.webp"
+    },
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/new-series-BPgB1pgU.webp"
+    },
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/logo-ZkLn7rqY.webp"
+    },
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/dramawave-JYta-J2M.webp"
+    },
+    {
+      "alt": "SkyProduction",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/sky-production-logo-CxL53A35.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/chevron-right-DRUVB53C.svg"
+    },
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/credit-Fvx0iRvN.webp"
+    },
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/description-D0ymzO_G.webp"
+    },
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/google-play-DFvvQRWM.webp"
+    },
+    {
+      "alt": "",
+      "src": "https://static-v1.mydramawave.com/frontend_static/assets/app-store-BVsC4YpI.webp"
+    }
+  ]
+}

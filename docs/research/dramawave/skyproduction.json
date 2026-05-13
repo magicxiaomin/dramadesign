@@ -1,0 +1,43 @@
+{
+  "label": "skyproduction",
+  "url": "https://skyproduction.ai/",
+  "ok": true,
+  "finalUrl": "https://skyproduction.ai/",
+  "status": 200,
+  "title": "SkyProduction AI",
+  "text": "登录\n企业套餐\n简体中文\n满血版 Seedance 2.0 1080P 超清画质现已登场，生成 15 秒长视频无需排队！\n\n灵感升维\n你的故事天生会动\n\n去创作\n✦\n✦\n\n灵感升维\n你的故事天生会动\n\n联系我们：support@skyproduction.cn",
+  "links": [
+    {
+      "text": "企业套餐",
+      "href": "https://rg975ojk5z.feishu.cn/share/base/form/shrcnlRpwCVV05DXVpHOFyoCcyd"
+    },
+    {
+      "text": "企业套餐",
+      "href": "https://rg975ojk5z.feishu.cn/share/base/form/shrcnlRpwCVV05DXVpHOFyoCcyd"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "BUTTON",
+      "text": "简体中文",
+      "cls": "flex items-center gap-1 md:px-2 py-1 text-text-1 md:hover:bg-fill-2 rounded-lg transition-colors cursor-pointer el-tooltip__trigger el-tooltip__trigger"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "登录",
+      "cls": "el-button el-button--primary md:!h-[38px] !h-[34px] md:!px-10 !px-3 md:!text-base !text-sm"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "简体中文",
+      "cls": "flex items-center gap-1 md:px-2 py-1 text-text-1 md:hover:bg-fill-2 rounded-lg transition-colors cursor-pointer el-tooltip__trigger el-tooltip__trigger"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "去创作\n✦\n✦",
+      "cls": "el-button el-button--primary magic-btn md:!h-[52px] md:!pl-[28px] md:!pr-[32px] md:!text-[28px] !h-[40px] !px-3 !text-lg !font-semibold"
+    }
+  ],
+  "inputs": [],
+  "manifest": []
+}

@@ -1,0 +1,19 @@
+{
+  "label": "recharge-interaction",
+  "url": "https://mydramawave.com/recharge-h5/",
+  "steps": [
+    {
+      "name": "initial",
+      "text": "Recharge Coins\nRecharging Account\nHow to find UID?\nDramawave UID\nConfirm\n\nRecharge Option\n\nairwallex\n1USD\n≈\n+200%\n1000\n+1000 Bonus\n$ 9.99\n2000\n+4000 Bonus\n$ 19.99\n3000\n+6000 Bonus\n$ 29.99\n6000\n+12000 Bonus\n$ 59.99\n\nNotice to Users:\n\n① Avoid purchasing Dramawave coins from unofficial or unauthorized websites to prevent unnecessary disputes.\n② Do not trust or share any unofficial information, such as fake lottery winnings, prize delivery requests, or addresses provided through external websites or communication groups. Only refer to the official website or in-system notifications for event updates.\n③ Offline transactions are not supported.\n④ Keep your account information private and never share it with anyone.\n⑤ Bonus coins, which function like regular coins, will expire and are always used first when unlocking content.\n⑥ Dramawave is not responsible for any disputes between users and third parties. If you experience any issues with recharging, please contact us at: dramawavesupport@mydramawave.com\n        \n\n【Terms of Service】&【Privacy Policy】"
+    },
+    {
+      "name": "empty-confirm",
+      "text": "Recharge Coins\nRecharging Account\nHow to find UID?\nDramawave UID\nConfirm\n\nRecharge Option\n\nairwallex\n1USD\n≈\n+200%\n1000\n+1000 Bonus\n$ 9.99\n2000\n+4000 Bonus\n$ 19.99\n3000\n+6000 Bonus\n$ 29.99\n6000\n+12000 Bonus\n$ 59.99\n\nNotice to Users:\n\n① Avoid purchasing Dramawave coins from unofficial or unauthorized websites to prevent unnecessary disputes.\n② Do not trust or share any unofficial information, such as fake lottery winnings, prize delivery requests, or addresses provided through external websites or communication groups. Only refer to the official website or in-system notifications for event updates.\n③ Offline transactions are not supported.\n④ Keep your account information private and never share it with anyone.\n⑤ Bonus coins, which function like regular coins, will expire and are always used first when unlocking content.\n⑥ Dramawave is not responsible for any disputes between users and third parties. If you experience any issues with recharging, please contact us at: dramawavesupport@mydramawave.com\n        \n\n【Terms of Service】&【Privacy Policy】\nPlease enter your recharge UID number"
+    },
+    {
+      "name": "test-uid-confirm",
+      "text": "Recharge Coins\nRecharging Account\nHow to find UID?\nDramawave UID\n\nlogout\nConfirm\n\nRecharge Option\n\nairwallex\n1USD\n≈\n+200%\n1000\n+1000 Bonus\n$ 9.99\n2000\n+4000 Bonus\n$ 19.99\n3000\n+6000 Bonus\n$ 29.99\n6000\n+12000 Bonus\n$ 59.99\n\nNotice to Users:\n\n① Avoid purchasing Dramawave coins from unofficial or unauthorized websites to prevent unnecessary disputes.\n② Do not trust or share any unofficial information, such as fake lottery winnings, prize delivery requests, or addresses provided through external websites or communication groups. Only refer to the official website or in-system notifications for event updates.\n③ Offline transactions are not supported.\n④ Keep your account information private and never share it with anyone.\n⑤ Bonus coins, which function like regular coins, will expire and are always used first when unlocking content.\n⑥ Dramawave is not responsible for any disputes between users and third parties. If you experience any issues with recharging, please contact us at: dramawavesupport@mydramawave.com\n        \n\n【Terms of Service】&【Privacy Policy】"
+    }
+  ],
+  "ok": true
+}

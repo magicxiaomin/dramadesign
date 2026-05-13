@@ -1,0 +1,135 @@
+{
+  "title": "Search for any movies at ReelShort",
+  "url": "https://www.reelshort.com/search",
+  "text": "Hot Movie\nRunaway Single Mom, Safe in His Arms\nEnd of the World, Start of My Empire\nMarried The Mafioso I Saved\nXL Stands for Xtra Love\nMy Secret Lover Is His Brother\nMovies\nCategories\nTopics\nMovies & TV Series\nABOUT\nSUPPORT\nCOMMUNITY\n© 2026 Crazy Maple Studio™, Inc. All Rights Reserved.\nGet ReelShort for more awesome movies\nOpen",
+  "buttons": [
+    {
+      "tag": "INPUT",
+      "text": "Search anything you like",
+      "cls": "w-full border-0 bg-transparent text-white px-8/vw text-16/vw md:px-8px md:text-16px focus:outline-none group-data-[query=false]:text-20px"
+    },
+    {
+      "tag": "INPUT",
+      "text": "Search anything you like",
+      "cls": "w-full border-0 bg-transparent text-white px-8/vw text-16/vw md:px-8px md:text-16px focus:outline-none group-data-[query=false]:text-20px"
+    }
+  ],
+  "links": [
+    {
+      "text": "Runaway Single Mom, Safe in His Arms",
+      "href": "https://www.reelshort.com/movie/runaway-single-mom-safe-in-his-arms-69d91acc42de055eb105ab81"
+    },
+    {
+      "text": "End of the World, Start of My Empire",
+      "href": "https://www.reelshort.com/movie/end-of-the-world-start-of-my-empire-69d91b034e68ac09390185be"
+    },
+    {
+      "text": "Married The Mafioso I Saved",
+      "href": "https://www.reelshort.com/movie/married-the-mafioso-i-saved-69c0a298c87f09a7e10d8ffe"
+    },
+    {
+      "text": "XL Stands for Xtra Love",
+      "href": "https://www.reelshort.com/movie/xl-stands-for-xtra-love-69d91ada60fde4d6ec0efc04"
+    },
+    {
+      "text": "My Secret Lover Is His Brother",
+      "href": "https://www.reelshort.com/movie/my-secret-lover-is-his-brother-69c66c0c03e82c80ed093e46"
+    },
+    {
+      "text": "Movies",
+      "href": "https://www.reelshort.com/search?keywords=&type=movies"
+    },
+    {
+      "text": "Categories",
+      "href": "https://www.reelshort.com/search?keywords=&type=categories"
+    },
+    {
+      "text": "Topics",
+      "href": "https://www.reelshort.com/search?keywords=&type=topics"
+    },
+    {
+      "text": "Runaway Single Mom, Safe in His Arms",
+      "href": "https://www.reelshort.com/movie/runaway-single-mom-safe-in-his-arms-69d91acc42de055eb105ab81"
+    },
+    {
+      "text": "End of the World, Start of My Empire",
+      "href": "https://www.reelshort.com/movie/end-of-the-world-start-of-my-empire-69d91b034e68ac09390185be"
+    },
+    {
+      "text": "Married The Mafioso I Saved",
+      "href": "https://www.reelshort.com/movie/married-the-mafioso-i-saved-69c0a298c87f09a7e10d8ffe"
+    },
+    {
+      "text": "XL Stands for Xtra Love",
+      "href": "https://www.reelshort.com/movie/xl-stands-for-xtra-love-69d91ada60fde4d6ec0efc04"
+    },
+    {
+      "text": "My Secret Lover Is His Brother",
+      "href": "https://www.reelshort.com/movie/my-secret-lover-is-his-brother-69c66c0c03e82c80ed093e46"
+    },
+    {
+      "text": "Terms of Service",
+      "href": "https://www.reelshort.com/user-agreement.html"
+    },
+    {
+      "text": "Privacy Policy",
+      "href": "https://www.reelshort.com/privacy-agreement.html"
+    },
+    {
+      "text": "Contact UsService Hours: Monday to Sunday, 12am to 8am(ET)",
+      "href": "mailto:reelshort.support@crazymaplestudio.com"
+    },
+    {
+      "text": "Media & Public Relations",
+      "href": "mailto:rachelbencosme@crazymaplestudio.com"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/ReelShortTV/"
+    },
+    {
+      "text": "",
+      "href": "https://www.youtube.com/@reelshortapp"
+    },
+    {
+      "text": "",
+      "href": "https://www.instagram.com/reelshortapp/"
+    },
+    {
+      "text": "",
+      "href": "https://www.tiktok.com/@reelshortapp"
+    },
+    {
+      "text": "",
+      "href": "https://reelshort.fandom.com/wiki/Local_Sitemap"
+    },
+    {
+      "text": "Contact Us",
+      "href": "mailto:reelshort.support@crazymaplestudio.com"
+    },
+    {
+      "text": "Media & Public Relations",
+      "href": "mailto:rachelbencosme@crazymaplestudio.com"
+    },
+    {
+      "text": "",
+      "href": "https://www.facebook.com/ReelShortTV/"
+    },
+    {
+      "text": "",
+      "href": "https://www.youtube.com/@reelshortapp"
+    },
+    {
+      "text": ".icon_instagram_svg__c{fill:#fff}",
+      "href": "https://www.instagram.com/reelshortapp/"
+    },
+    {
+      "text": ".icon_tiktok_svg__c{fill:rgba(255,255,255,.66)}",
+      "href": "https://www.tiktok.com/@reelshortapp"
+    },
+    {
+      "text": "",
+      "href": "https://reelshort.fandom.com/wiki/Local_Sitemap"
+    }
+  ]
+}

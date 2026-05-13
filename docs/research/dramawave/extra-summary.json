@@ -1,0 +1,38 @@
+[
+  {
+    "label": "recharge",
+    "url": "https://mydramawave.com/recharge-h5/",
+    "finalUrl": "https://mydramawave.com/recharge-h5/index",
+    "status": 200,
+    "title": "Recharge",
+    "ok": true,
+    "manifest": []
+  },
+  {
+    "label": "terms-rules",
+    "url": "https://mydramawave.com/rules/terms.html",
+    "finalUrl": "https://mydramawave.com/rules/terms.html",
+    "status": 200,
+    "title": "Terms of Service",
+    "ok": true,
+    "manifest": []
+  },
+  {
+    "label": "privacy-rules",
+    "url": "https://mydramawave.com/rules/privacy.html",
+    "finalUrl": "https://mydramawave.com/rules/privacy.html",
+    "status": 200,
+    "title": "Privacy Policy",
+    "ok": true,
+    "manifest": []
+  },
+  {
+    "label": "skyproduction",
+    "url": "https://skyproduction.ai/",
+    "finalUrl": "https://skyproduction.ai/",
+    "status": 200,
+    "title": "SkyProduction AI",
+    "ok": true,
+    "manifest": []
+  }
+]
